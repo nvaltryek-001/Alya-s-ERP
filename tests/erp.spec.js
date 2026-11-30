@@ -1,4 +1,4 @@
-﻿import { test, expect } from '@playwright/test';
+﻿import { test, expect } from './fixtures.js';
 
 test('dashboard matches the expected structure', async ({ page }) => {
   const errors = [];
