@@ -1,6 +1,6 @@
-# Alya's ERP — Academic Portal
+# Saptham ERP — Academic Portal
 
-Alya's ERP is a React-based academic management dashboard prototype built with Vite. It provides a frontend interface for exploring common college administration workflows using fictional demonstration data.
+Saptham ERP is a React-based academic management dashboard prototype built with Vite. It provides a frontend interface for exploring common college administration workflows using fictional demonstration data.
 
 > **Project status:** Frontend prototype. The current version uses local demo data and React state. Backend APIs, database persistence, and production authentication are not implemented.
 
@@ -23,7 +23,7 @@ Alya's ERP is a React-based academic management dashboard prototype built with V
 
 ## Overview
 
-Alya's ERP provides a single-page interface for reviewing sample academic information and demonstrating administrative workflows.
+Saptham ERP provides a single-page interface for reviewing sample academic information and demonstrating administrative workflows.
 
 The application includes a dashboard, student and faculty directories, examination scheduling, navigation, notifications, and additional academic workspaces.
 
@@ -109,9 +109,9 @@ Dependencies and available scripts are defined in `package.json`, with dependenc
 ## Project Structure
 
 ```text
-alyas-erp-frontend/
+saptham-erp-frontend/
 ├── public/
-│   └── alyas-logo.png
+│   └── saptham-logo.png
 ├── src/
 │   ├── main.jsx
 │   ├── style.css
@@ -154,7 +154,7 @@ The project has been tested on Windows using PowerShell.
 Example project location:
 
 ```text
-N:\alyas-erp-frontend
+N:\saptham-erp-frontend
 ```
 
 ## Installation
@@ -162,7 +162,7 @@ N:\alyas-erp-frontend
 Open PowerShell and navigate to the project directory:
 
 ```powershell
-Set-Location "N:\alyas-erp-frontend"
+Set-Location "N:\saptham-erp-frontend"
 npm install
 ```
 
@@ -173,7 +173,7 @@ This installs the dependencies declared in the package files.
 Start the Vite development server:
 
 ```powershell
-Set-Location "N:\alyas-erp-frontend"
+Set-Location "N:\saptham-erp-frontend"
 npm run dev
 ```
 
@@ -192,7 +192,7 @@ If Vite selects a different port, use the URL displayed in the terminal.
 Generate the production bundle:
 
 ```powershell
-Set-Location "N:\alyas-erp-frontend"
+Set-Location "N:\saptham-erp-frontend"
 npm run build
 ```
 
@@ -219,7 +219,7 @@ The project uses Playwright for browser-based automated tests.
 Run the full test suite:
 
 ```powershell
-Set-Location "N:\alyas-erp-frontend"
+Set-Location "N:\saptham-erp-frontend"
 npx playwright test
 ```
 
@@ -299,7 +299,7 @@ A successful production build does not guarantee that the application renders co
 2. Restart it:
 
    ```powershell
-   Set-Location "N:\alyas-erp-frontend"
+   Set-Location "N:\saptham-erp-frontend"
    npm run dev
    ```
 
@@ -325,10 +325,10 @@ Use the alternate URL printed by Vite, or stop the existing development server b
 Verify that this file exists:
 
 ```text
-public/alyas-logo.png
+public/saptham-logo.png
 ```
 
-The application references it as `/alyas-logo.png`.
+The application references it as `/saptham-logo.png`.
 
 ### The production build fails
 
@@ -357,6 +357,6 @@ Recommended development sequence:
 
 ---
 
-**Alya's ERP — Academic Portal**
+**Saptham ERP — Academic Portal**
 
 Frontend prototype for academic administration workflows.
