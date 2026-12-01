@@ -1,4 +1,4 @@
-﻿import { test, expect } from './fixtures.js';
+import { test, expect } from './fixtures.js';
 
 async function openStudents(page) {
   await page.goto('/');
@@ -76,7 +76,7 @@ test('student CSV export triggers a download', async ({ page }) => {
   await page.getByRole('button', { name: 'Export CSV' }).click();
   const download = await downloadPromise;
 
-  expect(download.suggestedFilename()).toBe('alyas-erp-students.csv');
+  expect(download.suggestedFilename()).toBe('saptham-erp-students.csv');
 });
 
 

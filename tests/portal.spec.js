@@ -58,7 +58,7 @@ test('admin faculty gets the full administrator console', async ({ page }) => {
 
 test('a tampered session cannot grant admin rights', async ({ page }) => {
   await page.addInitScript(() => {
-    sessionStorage.setItem('alyas-erp-session', JSON.stringify({ id: 'FAC0412', role: 'faculty', admin: true, expiresAt: Date.now() + 3600000 }));
+    sessionStorage.setItem('saptham-erp-session', JSON.stringify({ id: 'FAC0412', role: 'faculty', admin: true, expiresAt: Date.now() + 3600000 }));
   });
   await page.goto('/');
   await expect(page.getByRole('heading', { name: 'Teaching overview' })).toBeVisible();

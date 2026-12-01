@@ -1,4 +1,4 @@
-﻿import { test, expect } from './fixtures.js';
+import { test, expect } from './fixtures.js';
 
 test('dashboard matches the expected structure', async ({ page }) => {
   const errors = [];
@@ -7,7 +7,7 @@ test('dashboard matches the expected structure', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { name: 'Academic operations' })).toBeVisible();
 
-  await expect(page.locator('.brand')).toContainText("Alya's ERP");
+  await expect(page.locator('.brand')).toContainText("Saptham ERP");
   await expect(page.locator('.signed-in')).toContainText('Administrator');
 
   for (const label of [
@@ -32,7 +32,7 @@ test('dashboard matches the expected structure', async ({ page }) => {
   await expect(page.getByText('Needs attention')).toBeVisible();
   await expect(page.getByText(/Upcoming examinations/i)).toBeVisible();
 
-  await page.screenshot({ path: 'test-results/alyas-erp-dashboard.png', fullPage: true });
+  await page.screenshot({ path: 'test-results/saptham-erp-dashboard.png', fullPage: true });
   expect(errors, 'Browser JavaScript errors').toEqual([]);
 });
 

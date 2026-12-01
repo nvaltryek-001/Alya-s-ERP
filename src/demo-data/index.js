@@ -1,4 +1,4 @@
-// Alya's ERP demo dataset. This folder can be removed/replaced when live APIs are connected.
+// Saptham ERP demo dataset. This folder can be removed/replaced when live APIs are connected.
 // All records are fictional examples for frontend testing only.
 export const departments = [
   { name: 'CSE', attendance: 84.1, students: 1020, courses: 52, submitted: 50, locked: 41 },

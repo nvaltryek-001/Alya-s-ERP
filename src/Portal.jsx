@@ -85,8 +85,8 @@ export default function Portal({ user, onSignOut }) {
     <div className="app-shell">
       <aside className={`sidebar ${mobileNav ? 'mobile-open' : ''}`}>
         <div className="brand">
-          <img className="brand-logo" src="/aiet-logo.png" alt="AIET logo" />
-          <div className="brand-copy"><strong>Alya's ERP</strong><small>Academic portal</small></div>
+          <img className="brand-logo" src="/saptham-logo.png" alt="Saptham logo" />
+          <div className="brand-copy"><strong>Saptham ERP</strong><small>Academic portal</small></div>
           <button className="close-nav" aria-label="Close menu" onClick={() => setMobileNav(false)}><X size={18} /></button>
         </div>
         <div className="signed-in">
@@ -119,7 +119,7 @@ export default function Portal({ user, onSignOut }) {
           )}
         </nav>
         <div className="sidebar-footer">
-          <img className="partner-logo" src="/alyas-logo.png" alt="Technology partner logo" />
+          <img className="partner-logo" src="/saptham-logo.png" alt="Technology partner logo" />
           <div><span>Technology partner</span><b>v0.1 · Build 2026.10</b></div>
         </div>
       </aside>
@@ -156,7 +156,7 @@ export default function Portal({ user, onSignOut }) {
         </header>
         <div className="content">
           <View user={user} page={page} go={go} notify={notify} />
-          <footer className="content-footer"><span>© 2026 Alya's ERP - Academic portal</span><span><span className="live-dot" /> Mock data mode - Ready for API integration</span></footer>
+          <footer className="content-footer"><span>© 2026 Saptham ERP - Academic portal</span><span><span className="live-dot" /> Mock data mode - Ready for API integration</span></footer>
         </div>
       </main>
       {toast && <div className="toast"><CheckCircle2 size={17} />{toast}</div>}

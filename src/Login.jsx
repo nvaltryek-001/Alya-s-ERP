@@ -79,11 +79,11 @@ export default function Login({ onSignedIn }) {
     <div className="login-shell">
       <section className="login-brand">
         <div className="login-brand-head">
-          <img src="/aiet-logo.png" alt="AIET logo" />
+          <img src="/saptham-logo.png" alt="Saptham logo" />
           <div>
-            <h1>Alya's ERP</h1>
+            <h1>Saptham ERP</h1>
             <strong>Academic portal</strong>
-            <p>Alya's Institute of Engineering and Technology</p>
+            <p>Saptham Institute of Engineering and Technology</p>
           </div>
         </div>
         <div className="login-modules">
@@ -96,7 +96,7 @@ export default function Login({ onSignedIn }) {
           ))}
         </div>
         <div className="login-brand-foot">
-          <img src="/alyas-logo.png" alt="Saptham logo" />
+          <img src="/saptham-logo.png" alt="Saptham logo" />
           <div><small>Technology partner</small><strong>Saptham</strong></div>
           <small className="login-version">v0.1 · Build 2026.10</small>
         </div>

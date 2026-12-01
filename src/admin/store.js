@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 
 // Admin edits are kept in this browser's localStorage so they survive a reload.
 // There is no backend; replace this hook with API calls when one exists.
-const PREFIX = 'alyas-erp-data:v1:';
+const PREFIX = 'saptham-erp-data:v1:';
 
 export function usePersisted(key, seed) {
   const [value, setValue] = useState(() => {

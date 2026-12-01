@@ -17,7 +17,7 @@ export const DEMO_ACCOUNTS = [
   { role: 'faculty', id: 'FAC0412', name: 'Prof. Rohini Nayak', admin: false, password: 'Faculty@123' },
 ];
 
-const SESSION_KEY = 'alyas-erp-session';
+const SESSION_KEY = 'saptham-erp-session';
 const SESSION_TTL_MS = 8 * 60 * 60 * 1000;
 const MAX_ATTEMPTS = 5;
 const LOCKOUT_MS = 60 * 1000;
