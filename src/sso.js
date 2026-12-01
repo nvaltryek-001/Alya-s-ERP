@@ -25,10 +25,13 @@ export async function verifySsoToken(token) {
 const find = (role, id) => DEMO_ACCOUNTS.find((a) => a.role === role && a.id === id);
 
 // Maps the role chosen on the website to a demo account in this ERP.
+// Unknown roles return null (the user lands on the normal sign-in page).
+const ADMIN_ROLES = ['admin','principal','vice principal','office administrator','examination coordinator','accountant','librarian','transport administrator','hostel warden'];
 export function accountForClaims(claims) {
-  const r = String(claims.role || '').toLowerCase();
+  const r = String(claims.role || '').trim().toLowerCase();
   if (r === 'student') return find('student', '4AL23CS012');
   if (r === 'parent') return find('parent', '4AL23CS012');
   if (r === 'lecturer') return find('faculty', 'FAC0412');
-  return find('faculty', 'FAC101');
+  if (ADMIN_ROLES.includes(r)) return find('faculty', 'FAC101');
+  return null;
 }
